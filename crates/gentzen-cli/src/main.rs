@@ -77,8 +77,8 @@ fn run_demo_verify(
     // 3. Verify CU regression gate catches +15% bloat and renders SVG flamegraph
     let base = vec![
         ("Lundberg::CheckOutflowOrQuarantine".into(), 2_654),
-        ("Kaldor::SettleBatchMatch".into(), 10_801),
-        ("Bessel::ExerciseOption".into(), 10_558),
+        ("Unmoved::SettleBatchMatch".into(), 10_801),
+        ("Taper::ExerciseOption".into(), 10_558),
         ("Coase::AutoRefundExpiredSla".into(), 6_112),
     ];
     let bloated = vec![("Lundberg::CheckOutflowOrQuarantine".into(), 3_100)];
@@ -86,14 +86,14 @@ fn run_demo_verify(
 
     let frames = vec![
         CuFrame {
-            program: "kaldor".into(),
+            program: "unmoved".into(),
             instruction: "SettleBatchMatch".into(),
             source_line: "order_ops.rs:210".into(),
             depth: 0,
             cu_total: 10_801,
         },
         CuFrame {
-            program: "bessel".into(),
+            program: "taper".into(),
             instruction: "ExerciseOption".into(),
             source_line: "settle_ops.rs:145".into(),
             depth: 0,
@@ -114,14 +114,14 @@ fn run_demo_verify(
             cu_total: 2_654,
         },
         CuFrame {
-            program: "kaldor_core".into(),
+            program: "unmoved_core".into(),
             instruction: "verify_secp256r1_ix".into(),
             source_line: "math.rs:150".into(),
             depth: 1,
             cu_total: 4_800,
         },
         CuFrame {
-            program: "bessel_core".into(),
+            program: "taper_core".into(),
             instruction: "compute_amortized_payoff".into(),
             source_line: "math.rs:92".into(),
             depth: 1,
@@ -153,7 +153,7 @@ fn run_demo_verify(
     // 4. Audit real sibling SBPFv3 repos if requested & present, else audit self synthetic sBPFv3 ELF + Gentzen.lean
     let mut audited = Vec::new();
     if audit_siblings {
-        for name in ["kaldor", "bessel", "coase", "lundberg"] {
+        for name in ["unmoved", "taper", "coase", "lundberg"] {
             let p = Path::new("..").join(name);
             if p.join("target/deploy").join(format!("{name}.so")).exists() {
                 audited.push(audit_real_repo(name, &p)?);

@@ -3,17 +3,17 @@
 <text x="20" y="32" font-family="Helvetica,Arial,sans-serif" font-size="16" font-weight="bold" fill="#0F172A">Gentzen sBPFv3 Institutional Program Suite CU Flamegraph</text>
 <text x="20" y="52" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#475569">Total Root CU: 30125 · Line-Attributed sBPFv3 Compute Profile</text>
 <rect x="20.0" y="70" width="329.9" height="28" rx="4" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="1.2"/>
-<text x="26.0" y="88" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#0F172A">kaldor::SettleBatchMatch (10801 CU · 35.9%)</text>
+<text x="26.0" y="88" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#0F172A">unmoved::SettleBatchMatch (10801 CU · 35.9%)</text>
 <rect x="353.9" y="70" width="322.4" height="28" rx="4" fill="#D1FAE5" stroke="#047857" stroke-width="1.2"/>
-<text x="359.9" y="88" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#0F172A">bessel::ExerciseOption (10558 CU · 35.0%)</text>
+<text x="359.9" y="88" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#0F172A">taper::ExerciseOption (10558 CU · 35.0%)</text>
 <rect x="680.3" y="70" width="186.7" height="28" rx="4" fill="#FEF3C7" stroke="#B45309" stroke-width="1.2"/>
 <text x="686.3" y="88" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#0F172A">coase::AutoRefundExpiredSla (6112 CU · 20.3%)</text>
 <rect x="870.9" y="70" width="69.1" height="28" rx="4" fill="#FEE2E2" stroke="#B91C1C" stroke-width="1.2"/>
 <text x="876.9" y="88" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#0F172A">lundberg::CheckOutflowOrQuarantine (2654 CU · 8.8%)</text>
 <rect x="20.0" y="104" width="146.6" height="28" rx="4" fill="#E0E7FF" stroke="#4338CA" stroke-width="1.2"/>
-<text x="26.0" y="122" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#0F172A">kaldor_core::verify_secp256r1_ix (4800 CU · 15.9%)</text>
+<text x="26.0" y="122" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#0F172A">unmoved_core::verify_secp256r1_ix (4800 CU · 15.9%)</text>
 <rect x="170.6" y="104" width="104.4" height="28" rx="4" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="1.2"/>
-<text x="176.6" y="122" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#0F172A">bessel_core::compute_amortized_payoff (3420 CU · 11.4%)</text>
+<text x="176.6" y="122" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#0F172A">taper_core::compute_amortized_payoff (3420 CU · 11.4%)</text>
 <rect x="279.0" y="104" width="60.0" height="28" rx="4" fill="#D1FAE5" stroke="#047857" stroke-width="1.2"/>
 <text x="285.0" y="122" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#0F172A">coase_core::validate_a402_sla (1950 CU · 6.5%)</text>
 <rect x="343.0" y="104" width="60.0" height="28" rx="4" fill="#FEF3C7" stroke="#B45309" stroke-width="1.2"/>

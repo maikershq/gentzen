@@ -83,7 +83,7 @@ fn stav_detects_missing_signer_and_owner_and_provenance_rejects_custom_axiom() {
         "Good.lean".into(),
         "theorem conservation (a b : Nat) : a + b = b + a := by omega".into(),
     )]);
-    let att = issue_provenance_attestation("kaldor", "283c37eb", 3, &good_lean).unwrap();
+    let att = issue_provenance_attestation("unmoved", "283c37eb", 3, &good_lean).unwrap();
     assert_eq!(att.theorem_count, 1);
     assert!(att.zero_sorry && att.core_axioms_only);
 }
