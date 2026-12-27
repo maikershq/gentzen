@@ -1,0 +1,31 @@
+@startuml
+skinparam backgroundColor white
+skinparam defaultFontName Helvetica
+skinparam defaultFontSize 12
+skinparam shadowing false
+skinparam roundcorner 10
+skinparam ArrowColor #334155
+skinparam ArrowThickness 1.4
+
+title
+GENTZEN: sBPFv3 CU FLAMEGRAPH, PINOCCHIO CODAMA IDL/STAV & PROVENANCE CI GATE
+<color:#475569><size:11>Epoch 1111 sBPFv3 Binary Verification · STAV Safety Matrix (2612.12784) · Lean 4 -> ELF SHA-256 Attestation</size></color>
+end title
+
+rectangle "<b>Solana Program Workspace</b>\\n• Pinocchio / Quasar / Native Rust\\n• Compiled sBPFv3 ELF (.so)\\n• Lean 4 Proofs (lean/Proofs/)" as WS #EFF6FF;line:1D4ED8
+
+rectangle "<b>sBPFv3 ELF Inspector</b>\\n• Validates e_machine + e_flags >= 3\\n• Counts executable instructions\\n• Computes canonical ELF SHA-256" as ELF #ECFDF5;line:047857
+
+rectangle "<b>Codama IDL & STAV Gate</b>\\n• Extracts process_* & DISC_*\\n• Audits signer/owner/writable/PDA\\n• Emits Codama-1.0 JSON + findings" as IDL #FEF2F2;line:B91C1C
+
+rectangle "<b>CU Flamegraph & Diff</b>\\n• Line-attributed SVG flamegraph\\n• PR CU regression gate (bps cap)" as FLM #FEF3C7;line:B45309
+
+rectangle "<b>Provenance Attestation</b>\\n• Zero incomplete proof tokens\\n• Zero custom axioms\\n• Seals ELF SHA-256 + Proofs SHA-256" as ATT #F1F5F9;line:475569
+
+WS -right-> ELF : "target/deploy/*.so"
+WS -down-> IDL : "programs/*/src/*.rs"
+WS -down-> FLM : "LiteSVM CU traces"
+ELF -right-> ATT : "sBPFv3 digest"
+WS ..> ATT : "lean/Proofs/*.lean"
+
+@enduml

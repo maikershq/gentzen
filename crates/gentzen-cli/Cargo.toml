@@ -1,0 +1,15 @@
+[package]
+name = "gentzen-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "CLI for Gentzen sBPFv3 ELF inspector, CU flamegraph generator, Codama/STAV extractor, and Lean 4 provenance gate"
+
+[[bin]]
+name = "gentzen"
+path = "src/main.rs"
+
+[dependencies]
+gentzen-core = { path = "../gentzen-core" }
+serde.workspace = true
+serde_json.workspace = true

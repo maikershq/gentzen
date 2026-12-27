@@ -1,0 +1,271 @@
+{
+  "tool": "gentzen",
+  "version": "0.1.0",
+  "all_passed": true,
+  "legacy_sbpf_v2_blocked": true,
+  "stav_vuln_trap_caught": true,
+  "cu_regression_trap_caught": true,
+  "flamegraph_svg_bytes": 2555,
+  "audited_programs": [
+    {
+      "name": "kaldor",
+      "elf": {
+        "size_bytes": 61720,
+        "sha256_hex": "283c37eb2c5cd952d657d767e082242ab7448e1f889d426ba679098c31dead82",
+        "e_machine": 247,
+        "sbpf_version": 3,
+        "epoch_1111_compliant": true,
+        "section_count": 4,
+        "program_header_count": 3,
+        "executable_bytes": 59608,
+        "estimated_instructions": 7451,
+        "sections": [
+          {
+            "index": 0,
+            "sh_type": 0,
+            "sh_flags": 0,
+            "size_bytes": 0,
+            "estimated_instructions": 0
+          },
+          {
+            "index": 1,
+            "sh_type": 1,
+            "sh_flags": 51,
+            "size_bytes": 1592,
+            "estimated_instructions": 0
+          },
+          {
+            "index": 2,
+            "sh_type": 1,
+            "sh_flags": 6,
+            "size_bytes": 59608,
+            "estimated_instructions": 7451
+          },
+          {
+            "index": 3,
+            "sh_type": 3,
+            "sh_flags": 0,
+            "size_bytes": 25,
+            "estimated_instructions": 0
+          }
+        ]
+      },
+      "idl_instructions": 1,
+      "idl_accounts": 3,
+      "stav_findings": 1,
+      "attestation": {
+        "program_name": "kaldor",
+        "elf_sha256_hex": "283c37eb2c5cd952d657d767e082242ab7448e1f889d426ba679098c31dead82",
+        "sbpf_version": 3,
+        "proofs_sha256_hex": "d3c5ec6d7d183f9649a656488847fced2c881a420ee10049dc58fc6a71dbd48f",
+        "theorem_count": 6,
+        "theorems": [
+          "fee_bounded",
+          "settlement_conservation",
+          "no_overfill_residual",
+          "midpoint_band_ordered",
+          "escape_hatch_liveness",
+          "timelock_rotation_safe"
+        ],
+        "zero_sorry": true,
+        "core_axioms_only": true,
+        "attestation_sha256_hex": "b1c52b71d190c7186196d3151c547c608de17d95f9c45b46c0831d2c3b7dd852"
+      }
+    },
+    {
+      "name": "bessel",
+      "elf": {
+        "size_bytes": 60416,
+        "sha256_hex": "916d6f7428337a070bb373dbc48a307ae8f6c859c3c48256e0e9b9212cc5c446",
+        "e_machine": 247,
+        "sbpf_version": 3,
+        "epoch_1111_compliant": true,
+        "section_count": 4,
+        "program_header_count": 3,
+        "executable_bytes": 57160,
+        "estimated_instructions": 7145,
+        "sections": [
+          {
+            "index": 0,
+            "sh_type": 0,
+            "sh_flags": 0,
+            "size_bytes": 0,
+            "estimated_instructions": 0
+          },
+          {
+            "index": 1,
+            "sh_type": 1,
+            "sh_flags": 51,
+            "size_bytes": 2736,
+            "estimated_instructions": 0
+          },
+          {
+            "index": 2,
+            "sh_type": 1,
+            "sh_flags": 6,
+            "size_bytes": 57160,
+            "estimated_instructions": 7145
+          },
+          {
+            "index": 3,
+            "sh_type": 3,
+            "sh_flags": 0,
+            "size_bytes": 25,
+            "estimated_instructions": 0
+          }
+        ]
+      },
+      "idl_instructions": 1,
+      "idl_accounts": 2,
+      "stav_findings": 1,
+      "attestation": {
+        "program_name": "bessel",
+        "elf_sha256_hex": "916d6f7428337a070bb373dbc48a307ae8f6c859c3c48256e0e9b9212cc5c446",
+        "sbpf_version": 3,
+        "proofs_sha256_hex": "da3eccec500cc9ec9fc88b237036cde5d1e6c09e2a1b0c7209087eb29de15b6f",
+        "theorem_count": 7,
+        "theorems": [
+          "fixedMulFloor_le_left",
+          "survivalPow_bounded",
+          "survivalPow_antitone_step",
+          "decayed_notional_bounded",
+          "exercise_solvency_guaranteed",
+          "reclaim_preserves_solvency",
+          "exercise_conservation"
+        ],
+        "zero_sorry": true,
+        "core_axioms_only": true,
+        "attestation_sha256_hex": "f8e86e77271d86c8fc288da7e8dc9c23f49c9c6e786e2bc23e53e9dfda835007"
+      }
+    },
+    {
+      "name": "coase",
+      "elf": {
+        "size_bytes": 67096,
+        "sha256_hex": "b8b7f7998c1e26a88c027c555d7bbaef3cf1ce83d5d8432daca1e197ef9dc022",
+        "e_machine": 247,
+        "sbpf_version": 3,
+        "epoch_1111_compliant": true,
+        "section_count": 4,
+        "program_header_count": 3,
+        "executable_bytes": 63984,
+        "estimated_instructions": 7998,
+        "sections": [
+          {
+            "index": 0,
+            "sh_type": 0,
+            "sh_flags": 0,
+            "size_bytes": 0,
+            "estimated_instructions": 0
+          },
+          {
+            "index": 1,
+            "sh_type": 1,
+            "sh_flags": 51,
+            "size_bytes": 2592,
+            "estimated_instructions": 0
+          },
+          {
+            "index": 2,
+            "sh_type": 1,
+            "sh_flags": 6,
+            "size_bytes": 63984,
+            "estimated_instructions": 7998
+          },
+          {
+            "index": 3,
+            "sh_type": 3,
+            "sh_flags": 0,
+            "size_bytes": 25,
+            "estimated_instructions": 0
+          }
+        ]
+      },
+      "idl_instructions": 1,
+      "idl_accounts": 3,
+      "stav_findings": 1,
+      "attestation": {
+        "program_name": "coase",
+        "elf_sha256_hex": "b8b7f7998c1e26a88c027c555d7bbaef3cf1ce83d5d8432daca1e197ef9dc022",
+        "sbpf_version": 3,
+        "proofs_sha256_hex": "1e2cbb2760372762d51a31c706c07da3d4f007e77cbbb4c5b492f18f1a6b098b",
+        "theorem_count": 5,
+        "theorems": [
+          "odr_resolution_conservation",
+          "debt_netting_conservation",
+          "sla_auto_refund_exact",
+          "early_withdrawal_debt_soundness",
+          "settlement_zeroes_escrow"
+        ],
+        "zero_sorry": true,
+        "core_axioms_only": true,
+        "attestation_sha256_hex": "8b430a2c353ccbdb34297f83499a4071879941b5d02c5c34ff3946e410e8d106"
+      }
+    },
+    {
+      "name": "lundberg",
+      "elf": {
+        "size_bytes": 69592,
+        "sha256_hex": "9abe6e843ce849e83665ff494f26cf388abea3dc4da65cb67d7dd8a6485bc80f",
+        "e_machine": 247,
+        "sbpf_version": 3,
+        "epoch_1111_compliant": true,
+        "section_count": 4,
+        "program_header_count": 3,
+        "executable_bytes": 66392,
+        "estimated_instructions": 8299,
+        "sections": [
+          {
+            "index": 0,
+            "sh_type": 0,
+            "sh_flags": 0,
+            "size_bytes": 0,
+            "estimated_instructions": 0
+          },
+          {
+            "index": 1,
+            "sh_type": 1,
+            "sh_flags": 51,
+            "size_bytes": 2680,
+            "estimated_instructions": 0
+          },
+          {
+            "index": 2,
+            "sh_type": 1,
+            "sh_flags": 6,
+            "size_bytes": 66392,
+            "estimated_instructions": 8299
+          },
+          {
+            "index": 3,
+            "sh_type": 3,
+            "sh_flags": 0,
+            "size_bytes": 25,
+            "estimated_instructions": 0
+          }
+        ]
+      },
+      "idl_instructions": 1,
+      "idl_accounts": 5,
+      "stav_findings": 1,
+      "attestation": {
+        "program_name": "lundberg",
+        "elf_sha256_hex": "9abe6e843ce849e83665ff494f26cf388abea3dc4da65cb67d7dd8a6485bc80f",
+        "sbpf_version": 3,
+        "proofs_sha256_hex": "a5e6b7f5f187ab7503046afd8fdb8cbd60fd41cfdf71d5e433887f5013b38ff2",
+        "theorem_count": 6,
+        "theorems": [
+          "effectiveCap_monotonic",
+          "outflow_cap_soundness",
+          "guardian_privilege_monotonicity",
+          "virtual_offset_share_no_inflation",
+          "pro_rata_payout_solvency",
+          "guard_discount_bounded"
+        ],
+        "zero_sorry": true,
+        "core_axioms_only": true,
+        "attestation_sha256_hex": "3aa21659706c6b437eb9d7a9e7e96ea7115cc9e11a0a477c35f5a109f787cf27"
+      }
+    }
+  ]
+}
