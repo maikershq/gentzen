@@ -76,12 +76,12 @@ fn run_demo_verify(
 
     // 3. Verify CU regression gate catches +15% bloat and renders SVG flamegraph
     let base = vec![
-        ("Lundberg::CheckOutflowOrQuarantine".into(), 2_654),
+        ("Levee::CheckOutflowOrQuarantine".into(), 2_654),
         ("Unmoved::SettleBatchMatch".into(), 10_801),
         ("Taper::ExerciseOption".into(), 10_558),
-        ("Coase::AutoRefundExpiredSla".into(), 6_112),
+        ("Closure::AutoRefundExpiredSla".into(), 6_112),
     ];
-    let bloated = vec![("Lundberg::CheckOutflowOrQuarantine".into(), 3_100)];
+    let bloated = vec![("Levee::CheckOutflowOrQuarantine".into(), 3_100)];
     let cu_trap = check_cu_regression(&base, &bloated, 500).is_err();
 
     let frames = vec![
@@ -100,14 +100,14 @@ fn run_demo_verify(
             cu_total: 10_558,
         },
         CuFrame {
-            program: "coase".into(),
+            program: "closure".into(),
             instruction: "AutoRefundExpiredSla".into(),
             source_line: "escrow_ops.rs:255".into(),
             depth: 0,
             cu_total: 6_112,
         },
         CuFrame {
-            program: "lundberg".into(),
+            program: "levee".into(),
             instruction: "CheckOutflowOrQuarantine".into(),
             source_line: "guard_ops.rs:140".into(),
             depth: 0,
@@ -128,14 +128,14 @@ fn run_demo_verify(
             cu_total: 3_420,
         },
         CuFrame {
-            program: "coase_core".into(),
+            program: "closure_core".into(),
             instruction: "validate_a402_sla".into(),
             source_line: "math.rs:64".into(),
             depth: 1,
             cu_total: 1_950,
         },
         CuFrame {
-            program: "lundberg_core".into(),
+            program: "levee_core".into(),
             instruction: "evaluate_outflow".into(),
             source_line: "math.rs:33".into(),
             depth: 1,
@@ -153,7 +153,7 @@ fn run_demo_verify(
     // 4. Audit real sibling SBPFv3 repos if requested & present, else audit self synthetic sBPFv3 ELF + Gentzen.lean
     let mut audited = Vec::new();
     if audit_siblings {
-        for name in ["unmoved", "taper", "coase", "lundberg"] {
+        for name in ["unmoved", "taper", "closure", "levee"] {
             let p = Path::new("..").join(name);
             if p.join("target/deploy").join(format!("{name}.so")).exists() {
                 audited.push(audit_real_repo(name, &p)?);
