@@ -5,7 +5,7 @@
   "legacy_sbpf_v2_blocked": true,
   "stav_vuln_trap_caught": true,
   "cu_regression_trap_caught": true,
-  "flamegraph_svg_bytes": 2553,
+  "flamegraph_svg_bytes": 11558,
   "audited_programs": [
     {
       "name": "unmoved",

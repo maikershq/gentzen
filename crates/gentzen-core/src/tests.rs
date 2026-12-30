@@ -45,22 +45,22 @@ fn cu_flamegraph_and_pr_regression_gate() {
 
     let frames = vec![
         CuFrame {
-            program: "lundberg".into(),
+            program: "levee".into(),
             instruction: "CheckOutflowOrQuarantine".into(),
             source_line: "guard_ops.rs:140".into(),
             depth: 0,
             cu_total: 2_654,
         },
         CuFrame {
-            program: "lundberg_core".into(),
+            program: "levee_core".into(),
             instruction: "evaluate_outflow".into(),
             source_line: "math.rs:33".into(),
             depth: 1,
             cu_total: 980,
         },
     ];
-    let svg = render_cu_flamegraph_svg("Lundberg Fast Path", &frames);
-    assert!(svg.contains("<svg") && svg.contains("2654 CU"));
+    let svg = render_cu_flamegraph_svg("Levee Fast Path", &frames);
+    assert!(svg.contains("<svg") && svg.contains("2654 CU") && svg.contains("<clipPath"));
 }
 
 #[test]
